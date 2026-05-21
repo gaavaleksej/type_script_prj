@@ -5,6 +5,7 @@ import About from './pages/About'
 import Contacts from './pages/Contacts'
 import Login from './pages/Login'
 import Sign from './pages/Sign'
+import Сomment from './pages/Сomment'
 
 import Header from './components/Header'
 import Footer from './components/Footer'
@@ -24,6 +25,7 @@ function App() {
             <Route path='/contacts' element={<Contacts/>} />
             <Route path='/sign' element={<Sign/>} />
             <Route path='/login' element={<Login/>} />
+            <Route path="/comment" element={<Сomment/>} />
           </Routes>
         </main>
         <Footer />

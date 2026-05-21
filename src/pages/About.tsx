@@ -1,12 +1,22 @@
+import { Text } from '../components/Text';
+
 function About() {
-    return (
-        <>
-            <div className='h-180'>
-                <p className ='mt-10 text-xl text-center font-bold'>О нас</p>
-                <p className ='mt-10 mx-10'>Мы там.....</p>
-            </div>
-        </>
-    )
+  return (
+    <div className='h-180'>
+      <Text
+        size="title"
+        color="primary"
+        text="О нас"
+        className="font-bold block text-center mt-10"
+      />
+      <Text
+        size="medium"
+        color="primary"
+        text="Мы там....."
+        className="block text-center mt-10"
+      />
+    </div>
+  );
 }
 
 export default About;

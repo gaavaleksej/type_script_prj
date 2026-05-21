@@ -1,29 +1,51 @@
-import { Link } from 'react-router-dom'
+import { useNavigate } from 'react-router-dom';
+import { Button } from './Button'; 
 
 function Header() {
-    return (
-        <>
-            <header>
-                <nav className ="flex items-center justify-between flex-wrap bg-gray-200 p-8">
-                    <button className ="font-bold">
-                        <Link to='/'>На главную страницу</Link>
-                    </button>
-                    <button className ="font-bold">
-                        <Link to='/Login'>Войти</Link>
-                    </button>
-                    <button className ="font-bold">
-                        <Link to='/Sign'>Регистрация</Link>
-                    </button>
-                    <button className ="font-bold">
-                        <Link to='/contacts'>Контакты</Link>
-                    </button>
-                    <button className ="font-bold">
-                        <Link to='/about'>О нас</Link>
-                    </button>
-                </nav>
-            </header>
-        </>
-    )
+  const navigate = useNavigate();
+
+  return (
+    <header>
+      <nav className="flex items-center justify-between flex-wrap bg-gray-200 p-8 gap-4">
+        <Button
+          size="middle"
+          color="primary"
+          title="На главную страницу"
+          onClick={() => navigate('/')}
+        />
+        <Button
+          size="middle"
+          color="primary"
+          title="Войти"
+          onClick={() => navigate('/Login')}
+        />
+        <Button
+          size="middle"
+          color="primary"
+          title="Регистрация"
+          onClick={() => navigate('/Sign')}
+        />
+        <Button
+          size="middle"
+          color="primary"
+          title="Контакты"
+          onClick={() => navigate('/contacts')}
+        />
+        <Button
+          size="middle"
+          color="primary"
+          title="О нас"
+          onClick={() => navigate('/about')}
+        />
+        <Button
+          size="middle"
+          color="primary"
+          title="Отзывы"
+          onClick={() => navigate('/comment')}
+        />
+      </nav>
+    </header>
+  );
 }
 
-export default Header
+export default Header;

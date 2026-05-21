@@ -1,14 +1,34 @@
+import { Text } from '../components/Text';
+
 function Contacts() {
-    return (
-        <>
-            <div className='h-180'>
-                <p className ='mt-10 text-xl text-center font-bold'>Наши контакты:</p>
-                <p className ='mx-10 mt-10 italic'>Адрес: 3123123</p>
-                <p className ='mx-10 mt-1 italic'>Номер: +794343434343</p>
-                <p className ='mx-10 mt-1 italic'>Адрес эл почты: 1232132</p>
-            </div>
-        </>
-    )
+  return (
+    <div className="h-180 text-center">
+      <Text
+        size="title"
+        color="primary"
+        text="Наши контакты:"
+        className="font-bold block mt-10"
+      />
+      <Text
+        size="medium"
+        color="primary"
+        text="Адрес: 3123123"
+        className="block mt-10 italic"
+      />
+      <Text
+        size="medium"
+        color="primary"
+        text="Номер: +794343434343"
+        className="block mt-1 italic"
+      />
+      <Text
+        size="medium"
+        color="primary"
+        text="Адрес эл почты: 1232132"
+        className="block mt-1 italic"
+      />
+    </div>
+  );
 }
 
 export default Contacts;
